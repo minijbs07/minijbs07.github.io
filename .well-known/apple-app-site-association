@@ -7,6 +7,10 @@
           {
             "/": "/bg/*",
             "comment": "BusGo! stops, routes, tabs, sheets, journeys, widgets and shared experiences"
+          },
+          {
+            "/": "/busgo-web/*",
+            "comment": "BusGo App Clip Codes and installed-app handoff"
           }
         ]
       }
