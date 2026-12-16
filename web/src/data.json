@@ -1,0 +1,185 @@
+{
+  "lastUpdated": "2026-09-29T12:01:00.000Z",
+  "quienSoy": {
+    "bio": "Soy Javier. Estudio Ingeniería de Telecomunicaciones en la UC. Fuera de clase, dibujo pantallas, programo apps y las publico para que alguien las use de verdad.",
+    "photo": "ft.jpeg",
+    "education": [
+      {
+        "title": "Grado Ingeniería Telecomunicaciones",
+        "place": "UC",
+        "year": "2025 – Hoy",
+        "active": true
+      },
+      {
+        "title": "Bachillerato Tecnológico",
+        "place": "IES Albericia",
+        "year": "2023 – 2025",
+        "active": false
+      }
+    ],
+    "skills": [
+      "Swift / SwiftUI",
+      "Diseño de producto",
+      "iOS",
+      "JavaScript",
+      "Python"
+    ],
+    "interests": [
+      "Música",
+      "Productividad",
+      "Tech",
+      "Viajes",
+      "Fotografía"
+    ],
+    "orbits": [
+      "iOS Developer",
+      "Diseño de Producto",
+      "Telecom Student",
+      "Music Lover"
+    ]
+  },
+  "projects": [
+    {
+      "id": 1766168611255,
+      "title": "BUSGo!",
+      "desc": "Horarios en tiempo real, paradas cercanas y cada línea sobre el mapa de Santander.",
+      "category": "code",
+      "shape": "extra-wide",
+      "widget": "standard",
+      "bgImage": "images/busgo-home.jpg",
+      "url": "https://javib.es/bg",
+      "action": "link",
+      "isPortada": true,
+      "custom": {
+        "appStoreLink": "https://apps.apple.com/es/app/busgo/id6753916938"
+      },
+      "blocks": [],
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>"
+    },
+    {
+      "id": 1766169866973,
+      "title": "SHADE",
+      "desc": "Tu armario en el iPhone. Organiza prendas, prepara outfits y vístete según el día.",
+      "category": "code",
+      "shape": "wide",
+      "widget": "standard",
+      "bgImage": "images/shade-home.jpg",
+      "url": "https://javib.es/shade/",
+      "isPortada": false,
+      "custom": {
+        "appStoreLink": "https://apps.apple.com/es/app/shade/id6754871627"
+      },
+      "blocks": [],
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>"
+    },
+    {
+      "id": 1790672400000,
+      "title": "FoodGo!",
+      "desc": "Apunta una comida con una foto o unas palabras. Sigue calorías y macros sin perder tiempo.",
+      "category": "code",
+      "shape": "wide",
+      "widget": "standard",
+      "bgImage": "images/foodgo-1.jpg",
+      "url": "https://javib.es/FoodGo--Web/",
+      "isPortada": false,
+      "custom": {
+        "appStoreLink": "https://apps.apple.com/es/app/foodgo/id6761990334"
+      },
+      "blocks": []
+    },
+    {
+      "id": 1766170525076,
+      "title": "",
+      "desc": "",
+      "category": "life",
+      "shape": "portrait",
+      "widget": "spotify",
+      "bgImage": "",
+      "url": "",
+      "isPortada": false,
+      "custom": {
+        "songTitle": "DATA",
+        "artist": "Tainy",
+        "coverUrl": "images/data-cover.jpg",
+        "spotifyUrl": "https://open.spotify.com/album/2X6WyzpxY70eUn3lnewB7d"
+      },
+      "blocks": [],
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 0 0 0-7.78z\"/></svg>"
+    },
+    {
+      "id": 1766170457840,
+      "title": "Redes Sociales",
+      "desc": "",
+      "category": "life",
+      "shape": "portrait",
+      "widget": "linktree",
+      "bgImage": "",
+      "url": "",
+      "isPortada": false,
+      "custom": {
+        "links": "Instagram|https://www.instagram.com/minijbs07/,Twitter|https://x.com/minijbs07,GitHub|https://github.com/minijbs07"
+      },
+      "blocks": [],
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 0 0 0-7.78z\"/></svg>"
+    },
+    {
+      "id": 1772296105200,
+      "title": "",
+      "desc": "",
+      "category": "code",
+      "shape": "tile",
+      "widget": "appstore",
+      "bgImage": "",
+      "url": "",
+      "isPortada": false,
+      "custom": {
+        "appIcon": "images/busgo-icon.webp",
+        "appName": "BUSGo!",
+        "appDesc": "Muévete por Santander, mejor.",
+        "appPrice": "FREE",
+        "appUrl": "https://apps.apple.com/es/app/busgo/id6753916938"
+      },
+      "blocks": [],
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>"
+    },
+    {
+      "id": 1772296836364,
+      "title": "Nuevo",
+      "desc": "",
+      "category": "code",
+      "shape": "tile",
+      "widget": "appstore",
+      "bgImage": "",
+      "url": "",
+      "isPortada": false,
+      "custom": {
+        "appIcon": "images/shade-icon.webp",
+        "appName": "SHADE",
+        "appDesc": "Vístete de forma inteligente",
+        "appPrice": "FREE",
+        "appUrl": "https://apps.apple.com/es/app/shade/id6754871627"
+      },
+      "blocks": [],
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"16 18 22 12 16 6\"/><polyline points=\"8 6 2 12 8 18\"/></svg>"
+    },
+    {
+      "id": 1790672400001,
+      "title": "",
+      "desc": "",
+      "category": "code",
+      "shape": "tile",
+      "widget": "appstore",
+      "bgImage": "",
+      "url": "",
+      "isPortada": false,
+      "custom": {
+        "appIcon": "images/foodgo-icon.jpg",
+        "appName": "FoodGo!",
+        "appDesc": "Nutrición Fácil y Recetas IA",
+        "appPrice": "FREE",
+        "appUrl": "https://apps.apple.com/es/app/foodgo/id6761990334"
+      },
+      "blocks": []
+    }
+  ]
+}
